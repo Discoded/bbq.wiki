@@ -3,6 +3,9 @@ Project that records the temperature of a grill using a Thermistor and graphs th
 An ESP32 is connected to a Raspberry Pi to read a thermistor. The Raspberry Pi then hosts a Nodejs server to request data from the ESP32 and displays the graph using a Reactjs frontend.
 
 # ESP32 
+
+[ESP32 Code](https://github.com/Discoded/ESP32_BBQ/blob/main/src/main.ino)
+
 The ESP32 used is a TTGO LoRa SX1276 OLED board. The Raspberry Pi does not have an ADC that could be used to read from an analogue signal so this ESP32 is used to do so, as well as an immediate temperature reading using a display.
 
 The ESP32 periodically reads the analog signal, converts the signal into temperature reading in Celsius and stores the data. The Raspberry Pi is connected to the ESP32 using SPI and acts as a master to the slave(ESP32). 
